@@ -1,6 +1,6 @@
 # Contributing to Starter Infinity Chest
 
-See the [shared contribution guide](https://github.com/prprnya/.github/blob/main/CONTRIBUTING.md) for issue and pull request conventions.
+Follow the [shared contribution guidelines](https://github.com/prprnya/.github/blob/main/CONTRIBUTING.md) and the project-specific requirements below.
 
 [data.lua](data.lua) defines the item and entity. [control.lua](control.lua) registers the starting item through the freeplay interface and handles opening and closing the chest. Keep those handlers scoped to the starter chest.
 
